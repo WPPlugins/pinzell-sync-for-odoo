@@ -1,0 +1,198 @@
+# Copyright (C) 2026 Pinzell
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Pinzell Sync for Odoo 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pinzell-sync-for-odoo\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-11T22:03:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pinzell-sync-for-odoo\n"
+
+#. Plugin Name of the plugin
+#: pinzell-sync-for-odoo.php
+#: includes/class-pzso-admin.php:60
+msgid "Pinzell Sync for Odoo"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: pinzell-sync-for-odoo.php
+msgid "https://rgcglobalnet.com/pinzell-sync-for-odoo/"
+msgstr ""
+
+#. Description of the plugin
+#: pinzell-sync-for-odoo.php
+msgid "Send WooCommerce orders and customers to Odoo as quotations and contacts. Connection tester, dry-run preview and a redacted diagnostic export."
+msgstr ""
+
+#. Author of the plugin
+#: pinzell-sync-for-odoo.php
+msgid "Pinzell"
+msgstr ""
+
+#. Author URI of the plugin
+#: pinzell-sync-for-odoo.php
+msgid "https://rgcglobalnet.com/pinzell/"
+msgstr ""
+
+#: includes/class-pzso-admin.php:40
+msgid "Settings"
+msgstr ""
+
+#: includes/class-pzso-admin.php:48
+msgid "Odoo Sync"
+msgstr ""
+
+#: includes/class-pzso-admin.php:61
+msgid "Which Odoo works?"
+msgstr ""
+
+#: includes/class-pzso-admin.php:62
+msgid "Odoo Online (odoo.com hosting) only opens its external API on the Custom plan; the Standard and One App Free plans cannot be connected. Odoo.sh and self-hosted Odoo (Community or Enterprise) work on any plan."
+msgstr ""
+
+#: includes/class-pzso-admin.php:66
+msgid "Odoo URL"
+msgstr ""
+
+#: includes/class-pzso-admin.php:67
+msgid "Database"
+msgstr ""
+
+#: includes/class-pzso-admin.php:68
+msgid "User login"
+msgstr ""
+
+#: includes/class-pzso-admin.php:69
+msgid "Saved - leave empty to keep it"
+msgstr ""
+
+#: includes/class-pzso-admin.php:69
+msgid "Odoo: Preferences > Account Security > New API Key"
+msgstr ""
+
+#: includes/class-pzso-admin.php:70
+msgid "API key"
+msgstr ""
+
+#: includes/class-pzso-admin.php:72
+msgid "API"
+msgstr ""
+
+#: includes/class-pzso-admin.php:73
+msgid "Fallback product ID"
+msgstr ""
+
+#: includes/class-pzso-admin.php:73
+msgid "Odoo product used when a SKU is not found. Leave 0 to stop the push instead."
+msgstr ""
+
+#: includes/class-pzso-admin.php:74
+msgid "Shipping product ID"
+msgstr ""
+
+#: includes/class-pzso-admin.php:74
+msgid "Odoo service product for shipping costs. Leave 0 to add shipping as a note line."
+msgstr ""
+
+#: includes/class-pzso-admin.php:77
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-pzso-admin.php:80
+msgid "Connection test"
+msgstr ""
+
+#. translators: %s: date and time of the last test.
+#: includes/class-pzso-admin.php:83
+#, php-format
+msgid "Last test: %s"
+msgstr ""
+
+#: includes/class-pzso-admin.php:92
+msgid "Test connection"
+msgstr ""
+
+#: includes/class-pzso-admin.php:93
+msgid "Download diagnostic bundle (secrets removed)"
+msgstr ""
+
+#: includes/class-pzso-admin.php:96
+msgid "Activity"
+msgstr ""
+
+#: includes/class-pzso-admin.php:96
+msgid "Date"
+msgstr ""
+
+#: includes/class-pzso-admin.php:96
+msgid "Level"
+msgstr ""
+
+#: includes/class-pzso-admin.php:96
+msgid "Message"
+msgstr ""
+
+#: includes/class-pzso-admin.php:99
+msgid "Nothing yet."
+msgstr ""
+
+#: includes/class-pzso-admin.php:154
+#: includes/class-pzso-admin.php:170
+#: includes/class-pzso-admin.php:225
+#: includes/class-pzso-admin.php:284
+msgid "Not allowed."
+msgstr ""
+
+#: includes/class-pzso-admin.php:238
+msgid "Odoo"
+msgstr ""
+
+#. translators: %s: Odoo order reference.
+#: includes/class-pzso-admin.php:256
+#, php-format
+msgid "In Odoo as %s."
+msgstr ""
+
+#: includes/class-pzso-admin.php:266
+msgid "Connect Odoo first"
+msgstr ""
+
+#: includes/class-pzso-admin.php:270
+msgid "Preview (dry run)"
+msgstr ""
+
+#: includes/class-pzso-admin.php:272
+msgid "Send to Odoo"
+msgstr ""
+
+#: includes/class-pzso-admin.php:288
+msgid "Order not found."
+msgstr ""
+
+#: includes/class-pzso-admin.php:293
+msgid "Preview - nothing was written"
+msgstr ""
+
+#: includes/class-pzso-admin.php:293
+msgid "Not sent"
+msgstr ""
+
+#: includes/class-pzso-admin.php:293
+msgid "Sent to Odoo"
+msgstr ""
+
+#: includes/class-pzso-admin.php:299
+msgid "Odoo error"
+msgstr ""
+
+#. translators: %s: Odoo order reference, for example S00012.
+#: includes/class-pzso-sync.php:186
+#, php-format
+msgid "Sent to Odoo as %s."
+msgstr ""
