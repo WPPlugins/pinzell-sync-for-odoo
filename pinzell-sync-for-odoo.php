@@ -3,7 +3,7 @@
  * Plugin Name:       Pinzell Sync for Odoo
  * Plugin URI:        https://rgcglobalnet.com/pinzell-sync-for-odoo/
  * Description:       Send WooCommerce orders and customers to Odoo as quotations and contacts. Connection tester, dry-run preview and a redacted diagnostic export.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.6
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'PZSO_VERSION', '1.0.0' );
+define( 'PZSO_VERSION', '1.0.1' );
 define( 'PZSO_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/class-pzso-odoo-exception.php';
@@ -31,6 +31,7 @@ require_once __DIR__ . '/includes/class-pzso-settings.php';
 require_once __DIR__ . '/includes/class-pzso-log.php';
 require_once __DIR__ . '/includes/class-pzso-sync.php';
 require_once __DIR__ . '/includes/class-pzso-admin.php';
+require_once __DIR__ . '/includes/class-pzso-review.php';
 
 add_action(
 	'before_woocommerce_init',
@@ -54,4 +55,14 @@ add_action(
 		}
 	},
 	0
+);
+
+register_activation_hook( __FILE__, array( 'PZSO_Review', 'activate' ) );
+add_action(
+	'plugins_loaded',
+	static function () {
+		if ( is_admin() ) {
+			PZSO_Review::init();
+		}
+	}
 );

@@ -1,11 +1,11 @@
 === Pinzell Sync for Odoo ===
 Contributors: rgcglobalnet
-Tags: odoo, erp, orders, customers, sync
+Tags: odoo, woocommerce, order sync, erp, sync
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,22 @@ The preview lists it. Without a fallback product, the order is not sent until th
 
 No. It creates quotations (sales orders in draft). Invoicing stays in Odoo.
 
+= Does the free version send orders automatically? =
+
+No. In the free version you send each order yourself from the WooCommerce order screen. Automatic sending based on order status is part of the Pro add-on.
+
+= Is my customer data sent to Pinzell? =
+
+No. The plugin connects directly to the Odoo server you configure. Customer and order data go only to that server.
+
+= Is it compatible with WooCommerce High-Performance Order Storage and block checkout? =
+
+Yes. It supports HPOS and block checkout.
+
+= What happens to my Odoo data if I uninstall the plugin? =
+
+Uninstalling removes the plugin settings and log from WordPress. Contacts and quotations already created in Odoo remain there, and the Odoo references stored on WooCommerce orders are kept.
+
 == External services ==
 
 This plugin connects to the **Odoo server whose URL you enter in the settings** (your own Odoo: Odoo.sh, self-hosted or Odoo Online). Nothing is sent until you configure the connection, and requests only go to that URL.
@@ -96,10 +112,17 @@ Odoo is a trademark of Odoo S.A. This plugin is not affiliated with or endorsed 
 
 == Changelog ==
 
+= 1.0.1 =
+* Added a dismissible, optional review request for administrators after 7 days of use.
+* Improved search tags and expanded the FAQ.
+
 = 1.0.0 =
 * First release: order and customer push, preview (dry run), connection tester, diagnostic bundle, JSON-RPC and JSON-2.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Adds an optional review request for administrators and improves the documentation.
 
 = 1.0.0 =
 First release.
